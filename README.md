@@ -1,27 +1,13 @@
 ![](https://preview.redd.it/8hkekbti9a221.jpg?auto=webp&s=5f41fa425181a4de6337ae5397be19aacf8df171)
 <h1 align="left">Hi, I'm Shreya 👋</h1>
+I build things that make communities and workflows less annoying, and occasionally an app that makes me actually stand up from my desk.
 
 ### 🏢 What I Build
-- 🧠 **Automations:** I develop agentic workflows that integrate across enterprise tools at Automation Anywhere.
-- 🤝 **Communities:** I run meetups for Automation Anywhere and Golang Bangalore. 
-- 🎭 **Scenes & stories:** I create moments worth remembering with my improv troupes: No Pressure Improv and The Riot Act.
-
-### 🏗️ What I'm working on
-- 🪪 designing my digital business card
-- 🕸️ creating No Pressure Improv's website
-- 👩‍🔬 vibe coding a comedogenicity checking app
+- Agents that do real work — multi-agent systems built with LangGraph, Pydantic, and OpenRouter/Cohere, born out of hackathons I both compete in and organize
+- Communities that don't feel like meetings — hackathons, meetups, and Pathfinder events for Automation Anywhere and Golang Bangalore, from sponsor outreach to running 100+ person events end to end
+- Small, opinionated tools — built because the "real" solution didn't exist or was more annoying than the problem itself
 
 ### 🧰 Toolbox
-- 🩻 **Core:** Python, JavaScript/TypeScript, SQL, Git • Flask/FastAPI • React/Vite • OpenAI/Gemini APIs  
-- 🗣️ **Also speak:** Go (reading), Dart/Flutter (tinkering)  
-- 👷‍♀️ **Infra & ops-ish:** Docker, Vercel/Netlify • CI/CD basics
-- 🎨 **Design-ish:** Figma, Adobe
-
-### 💼 Work with me
-I like scrappy, useful things that solve problems and make life easier.  
-
-- ☕ Quick collabs on small, useful OSS  
-- 🧪 Prototyping community tools (moderation, discovery, learning)  
-- 🎤 Speaking/hosting dev meetups
+Python JavaScript/TypeScript SQL Flask/FastAPI React/Vite LangGraph Pydantic OpenAI/Gemini APIs — plus Go, Swift/SwiftUI, and Dart/Flutter in varying states of "getting dangerous"
 
 **Say hi**: [LinkedIn](https://www.linkedin.com/in/alt-shreya)
