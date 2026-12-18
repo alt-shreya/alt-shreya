@@ -18,7 +18,7 @@ I work in **developer relations**. I spend half my time running hackathons and m
 
 <img src="assets/h-community.svg" width="100%" alt="02 Community">
 
-| | |
+| Where | What I've done |
 |---|---|
 | 🏁 **Hackathons** | Ran a two-day hackathon in Bangalore: ~100 builders, 16 mentors, sponsors, prizes and comms, end to end |
 | 🗓️ **Meetups** | Monthly developer meetups, plus **Pathfinder** community events in Delhi and Mumbai |
