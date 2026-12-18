@@ -1,4 +1,4 @@
-<img align="right" width="100%" src="https://preview.redd.it/8hkekbti9a221.jpg?auto=webp&s=5f41fa425181a4de6337ae5397be19aacf8df171" alt="Hello there">
+<!-- <img align="right" width="100%" src="https://preview.redd.it/8hkekbti9a221.jpg?auto=webp&s=5f41fa425181a4de6337ae5397be19aacf8df171" alt="Hello there"> -->
 
 <img src="assets/banner.svg"  alt="SHREYA: communities & tools. DevRel / builder.">
 
