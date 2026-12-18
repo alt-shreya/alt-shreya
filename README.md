@@ -1,8 +1,8 @@
 <img align="right" width="100%" src="https://preview.redd.it/8hkekbti9a221.jpg?auto=webp&s=5f41fa425181a4de6337ae5397be19aacf8df171" alt="Hello there">
 
-<!-- <img src="assets/banner.svg"  alt="SHREYA: communities & tools. DevRel / builder."> -->
+<img src="assets/banner.svg"  alt="SHREYA: communities & tools. DevRel / builder.">
 
-<br>
+
 ### Hi, I'm Shreya 👋
 
 I build things that make communities and workflows less annoying, and occasionally an app that makes me actually stand up from my desk.
