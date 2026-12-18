@@ -21,12 +21,14 @@ I work in **developer relations** at Automation Anywhere. I build agentic workfl
 
 | Community | What I did |
 |---|---|
+| 🗓️ **Automation Anywhere** | Run monthly developer meetups across **6 Pathfinder chapters** (Delhi, Mumbai, Pune, Bangalore, Hyderabad, Chennai), averaging ~50 developers per meetup |
 | 🏁 **Hackathons** | Ran a two-day hackathon in Bangalore: ~100 builders, 16 mentors, sponsors, prizes and comms, end to end |
-| 🗓️ **Automation Anywhere** | Monthly developer meetups, plus **Pathfinder** community events in Delhi, Mumbai, Pune, Bangalore, Hyderabad and Chennai |
+| 🔎 **Jina AI** | Built their community and social media content: grew LinkedIn from **0 to 5,000** followers and community members from **800 to 1,700** |
+| 🐹 **Golang Bangalore** | Organized bimonthly Go meetups with **60–80 developers** each |
 | 🧑‍🏫 **Code in Place** | Volunteer section leader for Stanford's Code in Place, teaching Python to first-time programmers |
 | ⚛️ **Quantum** | Quantum Excellence distinction at Qiskit Global Summer School 2022. Curated the [community resource list](https://github.com/alt-shreya/qggss2022-resources) participants still star and fork |
-| 🔎 **Jina AI** | Built their community and social media content |
 | 🎭 **Improv** | Co-founded **No Pressure Improv** and built its [website](https://nopressureimprov.com) in Three.js. Listening first and building on what's in the room is how I run communities too |
+| 🎬 **Theatre & productions club** | Treasurer |
 
 <img src="assets/h-projects-v2.svg" width="100%" alt="03 Projects">
 
