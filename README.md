@@ -28,7 +28,7 @@ I work in **developer relations** at Automation Anywhere. I build agentic workfl
 | 🧑‍🏫 **Code in Place** | Volunteer section leader for Stanford's Code in Place, teaching Python to first-time programmers |
 | ⚛️ **Quantum** | Quantum Excellence distinction at Qiskit Global Summer School 2022. Curated the [community resource list](https://github.com/alt-shreya/qggss2022-resources) participants still star and fork |
 | 🎭 **Improv** | Co-founded **No Pressure Improv** and built its [website](https://nopressureimprov.com) in Three.js. Listening first and building on what's in the room is how I run communities too |
-| 🎬 **Theatre & productions club** | Treasurer |
+| 🎬 **Theatre & productions club** | Treasurer, a.k.a. DevRel's origin story 🦸. Kept the books, stretched a tiny budget and made the promo videos (yay, videos!) that got people into seats. Same job now, just with more API keys and fewer costume emergencies |
 
 <img src="assets/h-projects-v2.svg" width="100%" alt="03 Projects">
 
