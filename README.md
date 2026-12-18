@@ -28,7 +28,7 @@ I work in **developer relations** at Automation Anywhere. I build agentic workfl
 | 🔎 **Jina AI** | Built their community and social media content |
 | 🎭 **Improv** | Co-founded **No Pressure Improv** and built its [website](https://nopressureimprov.com) in Three.js. Listening first and building on what's in the room is how I run communities too |
 
-<img src="assets/h-projects.svg" width="100%" alt="03 Projects">
+<img src="assets/h-projects-v2.svg" width="100%" alt="03 Projects">
 
 | Project | What it is | Stack |
 |---|---|---|
