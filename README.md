@@ -12,7 +12,7 @@ I work in **developer relations** at Automation Anywhere. I build agentic workfl
 <br clear="right">
 
 ### 🎥 Featured video
-[I built an app to stop me buying stuff (PWA, works offline)](https://youtu.be/-CYQnhHAs7A)
+[![I built an app to stop me buying stuff](https://img.youtube.com/vi/-CYQnhHAs7A/maxresdefault.jpg)](https://youtu.be/-CYQnhHAs7A)
 A short walkthrough of buyte, an offline-first wishlist manager I built as a PWA.
 
 🔗 Try it here: https://buyte.netlify.app
